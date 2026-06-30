@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Blackjack</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id = 'deck'>
+        <img src='./BalatroCards/Deck_Back.png' alt='missing'>
+    </div>
+
+    <div class='dealer'>
+        <div id = 'dealerField'>
+            <div class='dealerHand'>
+                <img class='dealerCardImg' src='./BalatroCards/Deck_Back.png' alt='missing'>
+                <img class='dealerCardImg' src='./BalatroCards/Deck_Back.png' alt='missing'>
+            </div>
+        </div>
+        
+        <div class='scoreBox'>
+            <div id='dealerScoreElement'></div>
+        </div>
+    </div>
+
+    <div class='player'>
+        <div class='scoreBox'>
+            <div id='playerScoreElement'></div>
+        </div>
+        <div id = 'playerField'>
+            <div class='playerHand'>
+                <img class='playerCardImg' src='./BalatroCards/Deck_Back.png' alt='missing'>
+                <img class='playerCardImg' src='./BalatroCards/Deck_Back.png' alt='missing'>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class='actions'>
+        <button id='dealHit'>Delen</button>
+        <button id='pass'>Pas</button>
+    </div>
+
+    <div id = 'gameResult'></div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

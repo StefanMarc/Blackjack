@@ -1,0 +1,91 @@
+body {
+    background-color: green;
+}
+
+img {
+    width: 132px;
+    height: 174px;
+}
+
+#deck {
+    position: fixed;
+    left: 10%;
+    transform: translateX(-50%);
+    transform: translateY(50%);
+    bottom: 50%
+}
+
+.dealer,
+.player {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.dealer {
+    top: 10%;
+}
+
+.player {
+    bottom: 10%;
+}
+
+.playerHand,
+.dealerHand {
+    visibility: hidden;
+    display: flex;
+    gap: 10px;
+}
+
+
+.scoreBox {
+    width: 150px;
+    height: 38px;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.actions {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 25px;
+}
+
+.actions button {
+    min-width: 147px;
+    min-height: 50px;
+    padding: 12px 18px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.actions button#dealHit,
+.actions button#pass {
+    width: 147px;
+}
+
+#gameResult {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, 50%);
+    font-size: 2rem;
+}
